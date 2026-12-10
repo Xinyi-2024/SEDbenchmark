@@ -3,8 +3,7 @@
 Neo4j query-latency benchmark for the software evolution workloads.
 
 Runs against the graph written by load_neo.py. Timing, CSV output and CLI
-options match query_mdb.py and query_pg.py. 25 workloads: W8 is left out
-because the graph cannot answer it (see the note at W8).
+options match query_mdb.py and query_pg.py. 25 workloads.
 
 Graph schema:
     Nodes: Project, Commit, Branch, Tag, File, FileAction, Hunk, Issue,
@@ -376,11 +375,6 @@ def w07(driver, cfg):
             pair_weights[(a, b)] += 1
     return [{"author_a": a, "author_b": b, "shared_files": w}
             for (a, b), w in pair_weights.items()]
-
-
-# W8 (patch propagation) is not implemented for Neo4j. Commit nodes are merged
-# on revision_hash, so a hash shared by several projects is a single node with
-# a single author_date, and per-project first-seen dates cannot be recovered.
 
 
 @register("w09", "Time-Windowed Aggregation - Project Activity Evolution")

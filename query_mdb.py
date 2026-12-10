@@ -2,8 +2,8 @@
 """
 MongoDB query-latency benchmark for the software evolution workloads.
 
-Runs against the schema written by load_mdb.py. 26 workloads:
-    W1, W2, W3, W5, W7, W8, W9, W11, W13, W17, W18, W19, W20, W21, W24, W25,
+Runs against the schema written by load_mdb.py. 25 workloads:
+    W1, W2, W3, W5, W7, W9, W11, W13, W17, W18, W19, W20, W21, W24, W25,
     W26, W27, W28, W29, W31, W33, W34, W36, W37, W39
 
 Notes on equivalence with query_pg.py and query_neo.py:
@@ -392,28 +392,6 @@ def w07_developer_collaboration_graph(db: Database, cfg: dict):
         for a, b in itertools.combinations(sorted(map(str, doc["authors"])), 2):
             pair_weights[(a, b)] += 1
     return [{"author_a": a, "author_b": b, "shared_files": w} for (a, b), w in pair_weights.items()]
-
-
-# A commit hash that appears in more than one project is treated as a
-# propagated patch.
-@register("w08", "Temporal Propagation Analysis - Cross-Repo Patch Delay")
-def w08_patch_propagation_delay(db: Database, cfg: dict):
-    pipeline = [
-        {"$match": {"project_id": {"$in": cfg["all_sample_project_ids"]}}},
-        {"$group": {"_id": {"hash": "$revision_hash", "project_id": "$project_id"},
-                    "first_seen": {"$min": "$author_date"}}},
-        {"$group": {"_id": "$_id.hash",
-                    "occurrences": {"$push": {"project_id": "$_id.project_id", "first_seen": "$first_seen"}}}},
-        {"$match": {"$expr": {"$gt": [{"$size": "$occurrences"}, 1]}}},
-        {"$project": {"_id": 0, "revision_hash": "$_id",
-                      "upstream_date": {"$min": "$occurrences.first_seen"},
-                      "downstream_date": {"$max": "$occurrences.first_seen"}}},
-        {"$addFields": {"propagation_delay_days": {
-            "$divide": [{"$subtract": ["$downstream_date", "$upstream_date"]}, 86400000]}}},
-        {"$sort": {"propagation_delay_days": -1}},
-        {"$limit": 500},
-    ]
-    return list(db.commits.aggregate(pipeline, allowDiskUse=True))
 
 
 @register("w09", "Time-Windowed Aggregation - Project Activity Evolution")

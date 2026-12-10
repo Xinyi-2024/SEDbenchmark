@@ -4,11 +4,9 @@ PostgreSQL query-latency benchmark for the software evolution workloads.
 
 Runs against the schema written by load_pg.py (ObjectIds stored as
 VARCHAR(24)). Timing, CSV output and CLI options match query_mdb.py and
-query_neo.py. All 26 workloads are included.
+query_neo.py. 25 workloads.
 
 Notes on equivalence with the other two scripts:
-  - W8 is kept here. Unlike Neo4j, every source commit document is its own
-    row, so per-project first-seen dates of a shared hash are preserved.
   - W18 follows commit_parents.parent_commit_id, which the loader resolved
     per vcs_system, and returns ancestors only (depth > 0), like Neo4j.
   - W20 uses the GIN full-text index (whole-word matching), so result counts
@@ -338,33 +336,6 @@ def w07(conn, cfg):
             pair_weights[(a, b)] += 1
     return [{"author_a": a, "author_b": b, "shared_files": w}
             for (a, b), w in pair_weights.items()]
-
-
-@register("w08", "Temporal Propagation Analysis - Cross-Repo Patch Delay")
-def w08(conn, cfg):
-    sql = """
-    WITH per_project AS (
-        SELECT revision_hash, project_id, MIN(author_date) AS first_seen
-        FROM commits
-        WHERE project_id = ANY(%s)
-        GROUP BY revision_hash, project_id
-    ),
-    multi AS (
-        SELECT revision_hash,
-               MIN(first_seen) AS upstream_date,
-               MAX(first_seen) AS downstream_date
-        FROM per_project
-        GROUP BY revision_hash
-        HAVING COUNT(DISTINCT project_id) > 1
-    )
-    SELECT revision_hash,
-           upstream_date, downstream_date,
-           EXTRACT(EPOCH FROM (downstream_date - upstream_date))/86400.0 AS propagation_delay_days
-    FROM multi
-    ORDER BY propagation_delay_days DESC
-    LIMIT 500
-    """
-    return fetch(conn, sql, (cfg["all_sample_project_ids"],))
 
 
 @register("w09", "Time-Windowed Aggregation - Project Activity Evolution")
