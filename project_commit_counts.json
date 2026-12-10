@@ -1,0 +1,590 @@
+[
+  {
+    "project_name": "jena",
+    "project_id": "5cb58add0da3ef7463511086",
+    "vcs_system_id": "5cb58b44504acf99a4cf1827",
+    "commit_count": 21365
+  },
+  {
+    "project_name": "jackrabbit",
+    "project_id": "5db7e7440da3ef03c5c29845",
+    "vcs_system_id": "5db7f9773dfe5ddb851cdfe3",
+    "commit_count": 13432
+  },
+  {
+    "project_name": "storm",
+    "project_id": "5b7ffd4e0da3ef049126bdbd",
+    "vcs_system_id": "5b7ffe9530a71b06bc70c038",
+    "commit_count": 13097
+  },
+  {
+    "project_name": "kylin",
+    "project_id": "5b43728b0da3ef07106a790f",
+    "vcs_system_id": "5b43737430a71b06bcbdd168",
+    "commit_count": 12975
+  },
+  {
+    "project_name": "maven",
+    "project_id": "5e84988880c620a732667310",
+    "vcs_system_id": "5e84bef0a18d971248f66f1f",
+    "commit_count": 12594
+  },
+  {
+    "project_name": "activemq",
+    "project_id": "5e71c4d43c63727691322420",
+    "vcs_system_id": "5e71ce99a18d9712488b3a92",
+    "commit_count": 12522
+  },
+  {
+    "project_name": "usergrid",
+    "project_id": "61699f852d6371da535b3920",
+    "vcs_system_id": "6169a02bf73e2aa390f064b9",
+    "commit_count": 11187
+  },
+  {
+    "project_name": "phoenix",
+    "project_id": "5ca733460da3ef745ec4cc83",
+    "vcs_system_id": "5ca733a0504acf99a4f010e6",
+    "commit_count": 11006
+  },
+  {
+    "project_name": "derby",
+    "project_id": "5bdc03c30da3ef21a62b756c",
+    "vcs_system_id": "5bdd877535e3ea2b7b2c363f",
+    "commit_count": 10973
+  },
+  {
+    "project_name": "pdfbox",
+    "project_id": "5bc5cf050da3ef0de20a7284",
+    "vcs_system_id": "5bc5d34957674ee16701b68a",
+    "commit_count": 10413
+  },
+  {
+    "project_name": "archiva",
+    "project_id": "5b5838020da3ef04920e02fc",
+    "vcs_system_id": "5b58389e30a71b06bc09eff5",
+    "commit_count": 10261
+  },
+  {
+    "project_name": "airavata",
+    "project_id": "5e8ecd873c63727691322421",
+    "vcs_system_id": "5e90942ca18d971248b8b899",
+    "commit_count": 9513
+  },
+  {
+    "project_name": "jspwiki",
+    "project_id": "5b6446e40da3ef048efc47dd",
+    "vcs_system_id": "5c38b0cf621a9a77b3994931",
+    "commit_count": 8809
+  },
+  {
+    "project_name": "xerces2-j",
+    "project_id": "5b72ac790da3ef049126bdb9",
+    "vcs_system_id": "5b72ad0230a71b06bc390ca7",
+    "commit_count": 7787
+  },
+  {
+    "project_name": "sis",
+    "project_id": "6161afe13298191e9c3db4e4",
+    "vcs_system_id": "6161b007f73e2aa39096e00e",
+    "commit_count": 7524
+  },
+  {
+    "project_name": "openjpa",
+    "project_id": "5f1050f2eafc140f94041bf7",
+    "vcs_system_id": "5f3a920caf02e2d6ded8d5db",
+    "commit_count": 7270
+  },
+  {
+    "project_name": "commons-math",
+    "project_id": "58bfd5860da3ef7cef464c78",
+    "vcs_system_id": "58bfd79dfa94f2c7f0d32551",
+    "commit_count": 7222
+  },
+  {
+    "project_name": "kafka",
+    "project_id": "5b0fa95e0da3ef431af80833",
+    "vcs_system_id": "5b0fc400328aa9d5310a17d0",
+    "commit_count": 6971
+  },
+  {
+    "project_name": "cayenne",
+    "project_id": "5b3b2d520da3ef789ec953ea",
+    "vcs_system_id": "5b3b305530a71b06bc5bba5b",
+    "commit_count": 6619
+  },
+  {
+    "project_name": "tapestry-5",
+    "project_id": "610939f8a6eb327cba047eca",
+    "vcs_system_id": "61093a4df73e2aa390167e44",
+    "commit_count": 6311
+  },
+  {
+    "project_name": "systemml",
+    "project_id": "5b7ad7860da3ef049126bdbb",
+    "vcs_system_id": "5b7ade4830a71b06bcc0fb73",
+    "commit_count": 6196
+  },
+  {
+    "project_name": "fineract",
+    "project_id": "608c3a354064fcb5083898b6",
+    "vcs_system_id": "608c3a6cc26a57681e5764e8",
+    "commit_count": 6113
+  },
+  {
+    "project_name": "struts",
+    "project_id": "5b2225520da3ef3e52ece5e2",
+    "vcs_system_id": "5b23df3c30a71b06bc01e16a",
+    "commit_count": 6080
+  },
+  {
+    "project_name": "directory-studio",
+    "project_id": "6076b1088d56179891397c6f",
+    "vcs_system_id": "6076b15cc26a57681e04d028",
+    "commit_count": 6061
+  },
+  {
+    "project_name": "manifoldcf",
+    "project_id": "5c3f09db0da3ef512137483f",
+    "vcs_system_id": "5c3f0a7c621a9a77b35f3add",
+    "commit_count": 5936
+  },
+  {
+    "project_name": "commons-lang",
+    "project_id": "5bbe0efb0da3ef0ddd6d593d",
+    "vcs_system_id": "5bbe0f4057674ee16793f245",
+    "commit_count": 5792
+  },
+  {
+    "project_name": "james",
+    "project_id": "5bc0509e0da3ef0ddd6d593e",
+    "vcs_system_id": "5bc05bff57674ee1678cd8a2",
+    "commit_count": 5764
+  },
+  {
+    "project_name": "nifi",
+    "project_id": "5bd022e30da3ef1a10738359",
+    "vcs_system_id": "5bd0268235e3ea2b7bbfdbae",
+    "commit_count": 5376
+  },
+  {
+    "project_name": "pig",
+    "project_id": "5b2903690da3ef789cc240ea",
+    "vcs_system_id": "5b2903c930a71b06bc3e9afc",
+    "commit_count": 5064
+  },
+  {
+    "project_name": "uima-ducc",
+    "project_id": "616813a52d6371da535b391f",
+    "vcs_system_id": "616813dff73e2aa390922bb8",
+    "commit_count": 5018
+  },
+  {
+    "project_name": "tika",
+    "project_id": "5b4853f80da3ef0712a85127",
+    "vcs_system_id": "5b48548030a71b06bcb34faf",
+    "commit_count": 4933
+  },
+  {
+    "project_name": "velocity-engine",
+    "project_id": "6110d80c27ad48a9ceb48659",
+    "vcs_system_id": "6110d832f73e2aa3909a0252",
+    "commit_count": 4833
+  },
+  {
+    "project_name": "roller",
+    "project_id": "5d91bcdd0da3ef35d1432e3c",
+    "vcs_system_id": "5d91be0d3dfe5ddb85d05b4f",
+    "commit_count": 4798
+  },
+  {
+    "project_name": "zeppelin",
+    "project_id": "5b110ee90da3ef05a99f0de6",
+    "vcs_system_id": "5b110f43328aa9d53131e747",
+    "commit_count": 4735
+  },
+  {
+    "project_name": "openwebbeans",
+    "project_id": "60a24ac427ad48a9ceb48656",
+    "vcs_system_id": "60a24afac26a57681e7936d1",
+    "commit_count": 4271
+  },
+  {
+    "project_name": "mahout",
+    "project_id": "5b1f9fbb0da3ef49b7d0a480",
+    "vcs_system_id": "5b1fa04730a71b06bc3734c1",
+    "commit_count": 4167
+  },
+  {
+    "project_name": "reef",
+    "project_id": "61093a618d56179891397c7b",
+    "vcs_system_id": "61093a87f73e2aa39016f33e",
+    "commit_count": 3952
+  },
+  {
+    "project_name": "httpcomponents-core",
+    "project_id": "5d8cb4a10da3ef0b68077801",
+    "vcs_system_id": "5d8ccfb33dfe5ddb8590d841",
+    "commit_count": 3905
+  },
+  {
+    "project_name": "ranger",
+    "project_id": "5c4576f30da3ef08928c5fd7",
+    "vcs_system_id": "5c457763621a9a77b39c4e87",
+    "commit_count": 3785
+  },
+  {
+    "project_name": "xmlgraphics-batik",
+    "project_id": "60814f734064fcb5083898b4",
+    "vcs_system_id": "60814fb0c26a57681ef1e642",
+    "commit_count": 3760
+  },
+  {
+    "project_name": "wss4j",
+    "project_id": "5b485f310da3ef07106a7910",
+    "vcs_system_id": "5b48c77f30a71b06bc783ba8",
+    "commit_count": 3734
+  },
+  {
+    "project_name": "commons-configuration",
+    "project_id": "5bed83440da3ef21a2107882",
+    "vcs_system_id": "5bed83ca35e3ea2b7be8d7c9",
+    "commit_count": 3717
+  },
+  {
+    "project_name": "helix",
+    "project_id": "5cb58a500da3ef74602db8dd",
+    "vcs_system_id": "5cb58a72504acf99a4cd92ec",
+    "commit_count": 3712
+  },
+  {
+    "project_name": "httpcomponents-client",
+    "project_id": "5cd27fe20da3ef671cda02e7",
+    "vcs_system_id": "5cd2806d504acf99a4cd728c",
+    "commit_count": 3706
+  },
+  {
+    "project_name": "tez",
+    "project_id": "5b76be770da3ef049126bdba",
+    "vcs_system_id": "5b76bead30a71b06bcadc156",
+    "commit_count": 3683
+  },
+  {
+    "project_name": "nutch",
+    "project_id": "5b45f6670da3ef0712a85125",
+    "vcs_system_id": "5b45f6e130a71b06bcdc8b92",
+    "commit_count": 3532
+  },
+  {
+    "project_name": "commons-validator",
+    "project_id": "5bf29d060da3ef21a62b7570",
+    "vcs_system_id": "5bf29f3835e3ea2b7b32fab0",
+    "commit_count": 3416
+  },
+  {
+    "project_name": "commons-collections",
+    "project_id": "5bed254e0da3ef21a62b756d",
+    "vcs_system_id": "5bed25af35e3ea2b7b8bb711",
+    "commit_count": 3380
+  },
+  {
+    "project_name": "santuario-java",
+    "project_id": "5caee5640da3ef745ec4cc84",
+    "vcs_system_id": "5caee581504acf99a41428a8",
+    "commit_count": 3376
+  },
+  {
+    "project_name": "freemarker",
+    "project_id": "60a24a978d56179891397c71",
+    "vcs_system_id": "60a24ad9c26a57681e786a7b",
+    "commit_count": 3370
+  },
+  {
+    "project_name": "portals-pluto",
+    "project_id": "615c13af3298191e9c3db4e3",
+    "vcs_system_id": "615c1f72f73e2aa3901d97fb",
+    "commit_count": 3320
+  },
+  {
+    "project_name": "maven-surefire",
+    "project_id": "614d90dff4bb27b887c2f3ed",
+    "vcs_system_id": "614da8f1f73e2aa390da0ece",
+    "commit_count": 3317
+  },
+  {
+    "project_name": "bigtop",
+    "project_id": "5da724f20da3ef03c84bcf48",
+    "vcs_system_id": "5da726db3dfe5ddb85120d96",
+    "commit_count": 3298
+  },
+  {
+    "project_name": "commons-jexl",
+    "project_id": "5beebd530da3ef21a2107883",
+    "vcs_system_id": "5bef240c35e3ea2b7bbd7dca",
+    "commit_count": 3276
+  },
+  {
+    "project_name": "ant-ivy",
+    "project_id": "58c8979e0da3ef6363ccb8de",
+    "vcs_system_id": "58c898dee4f89451f5d88604",
+    "commit_count": 3189
+  },
+  {
+    "project_name": "curator",
+    "project_id": "608b9b0227ad48a9ceb48654",
+    "vcs_system_id": "608b9b33c26a57681ebf90b6",
+    "commit_count": 3131
+  },
+  {
+    "project_name": "juddi",
+    "project_id": "61093ee18d56179891397c7c",
+    "vcs_system_id": "61093f0af73e2aa390317d36",
+    "commit_count": 3119
+  },
+  {
+    "project_name": "oozie",
+    "project_id": "5e6f7e7e0da3ef2ed37503a8",
+    "vcs_system_id": "5e6f7ef0a18d971248ff9812",
+    "commit_count": 3112
+  },
+  {
+    "project_name": "zookeeper",
+    "project_id": "5ca4c6b26bcebe2f4003c6e4",
+    "vcs_system_id": "5b27cbda30a71b06bcf8660d",
+    "commit_count": 2952
+  },
+  {
+    "project_name": "calcite",
+    "project_id": "5b34a9210da3ef789cc240ec",
+    "vcs_system_id": "5b34a9c830a71b06bc3d9ef3",
+    "commit_count": 2926
+  },
+  {
+    "project_name": "oodt",
+    "project_id": "615b1a1514fce7546046bf26",
+    "vcs_system_id": "615b1a4df73e2aa390b55262",
+    "commit_count": 2883
+  },
+  {
+    "project_name": "avro",
+    "project_id": "5e715356b17d31206492bf58",
+    "vcs_system_id": "5e715f2ba18d971248399b9c",
+    "commit_count": 2788
+  },
+  {
+    "project_name": "commons-compress",
+    "project_id": "5bed583a0da3ef21a58b337c",
+    "vcs_system_id": "5bed61cc35e3ea2b7b2a1805",
+    "commit_count": 2755
+  },
+  {
+    "project_name": "opennlp",
+    "project_id": "5b27c4cc0da3ef789daec0a1",
+    "vcs_system_id": "5b27c64830a71b06bceb0ead",
+    "commit_count": 2685
+  },
+  {
+    "project_name": "flume",
+    "project_id": "5bc5fab40da3ef0dde0d1fed",
+    "vcs_system_id": "5bc5fafb57674ee1670aebb4",
+    "commit_count": 2559
+  },
+  {
+    "project_name": "karaf-cellar",
+    "project_id": "6110e8974064fcb5083898ba",
+    "vcs_system_id": "6110e91ef73e2aa3905d6175",
+    "commit_count": 2557
+  },
+  {
+    "project_name": "falcon",
+    "project_id": "5b4329280da3ef07116c76f0",
+    "vcs_system_id": "5b43298730a71b06bcad677e",
+    "commit_count": 2550
+  },
+  {
+    "project_name": "cxf-fediz",
+    "project_id": "60a24a6992d37bcecc65bf82",
+    "vcs_system_id": "60a24a99c26a57681e779cbe",
+    "commit_count": 2547
+  },
+  {
+    "project_name": "commons-digester",
+    "project_id": "5bee79dc0da3ef21a58b337d",
+    "vcs_system_id": "5bee7a1f35e3ea2b7b2f8cf7",
+    "commit_count": 2535
+  },
+  {
+    "project_name": "lens",
+    "project_id": "5b89102a0da3ef04920e02fe",
+    "vcs_system_id": "5b89106030a71b06bc19f0c3",
+    "commit_count": 2418
+  },
+  {
+    "project_name": "deltaspike",
+    "project_id": "5b62dc8b0da3ef049126bdb8",
+    "vcs_system_id": "5b62dcc930a71b06bc8cce90",
+    "commit_count": 2311
+  },
+  {
+    "project_name": "qpid-jms",
+    "project_id": "615e90db3044794dcc96fe1e",
+    "vcs_system_id": "615e9105f73e2aa390c8a69b",
+    "commit_count": 2305
+  },
+  {
+    "project_name": "samza",
+    "project_id": "5d91bc110da3ef35ce147e4a",
+    "vcs_system_id": "5d91bc603dfe5ddb85cc81c8",
+    "commit_count": 2274
+  },
+  {
+    "project_name": "commons-net",
+    "project_id": "5bec1d600da3ef21a3a094af",
+    "vcs_system_id": "5bec1d8835e3ea2b7b59d768",
+    "commit_count": 2270
+  },
+  {
+    "project_name": "commons-io",
+    "project_id": "5bee7a580da3ef21a58b337f",
+    "vcs_system_id": "5beea15335e3ea2b7b3e6812",
+    "commit_count": 2262
+  },
+  {
+    "project_name": "parquet-mr",
+    "project_id": "5b4769050da3ef0712a85126",
+    "vcs_system_id": "5b47693d30a71b06bc04ba2e",
+    "commit_count": 2249
+  },
+  {
+    "project_name": "commons-vfs",
+    "project_id": "5bf29db50da3ef21a3a094b2",
+    "vcs_system_id": "5bf29f3b35e3ea2b7b336810",
+    "commit_count": 2212
+  },
+  {
+    "project_name": "commons-dbcp",
+    "project_id": "5c87a9510da3ef6c89b69038",
+    "vcs_system_id": "5c87a96c504acf99a4de5a18",
+    "commit_count": 2205
+  },
+  {
+    "project_name": "maven-scm",
+    "project_id": "6149f43cb0e435ddc69c115b",
+    "vcs_system_id": "6149f45ff73e2aa390d368cb",
+    "commit_count": 2183
+  },
+  {
+    "project_name": "directory-kerby",
+    "project_id": "608b9e8d4064fcb5083898b5",
+    "vcs_system_id": "608ba2a4c26a57681efdb0ab",
+    "commit_count": 2074
+  },
+  {
+    "project_name": "knox",
+    "project_id": "5bdb01850da3ef21a58b3377",
+    "vcs_system_id": "5bdb4f2435e3ea2b7ba43f09",
+    "commit_count": 2069
+  },
+  {
+    "project_name": "maven-doxia",
+    "project_id": "61486e4edde5881c37c6143f",
+    "vcs_system_id": "61486ebff73e2aa39055f3b3",
+    "commit_count": 1967
+  },
+  {
+    "project_name": "streams",
+    "project_id": "5d91bbb20da3ef35cfd2f443",
+    "vcs_system_id": "5d91bc213dfe5ddb85cc1e0e",
+    "commit_count": 1945
+  },
+  {
+    "project_name": "velocity-tools",
+    "project_id": "6110d8254064fcb5083898b9",
+    "vcs_system_id": "6110d842f73e2aa3909a1ddb",
+    "commit_count": 1905
+  },
+  {
+    "project_name": "mina-sshd",
+    "project_id": "5d9edd090da3ef03c84bcf46",
+    "vcs_system_id": "5d9edd6d3dfe5ddb852cc22f",
+    "commit_count": 1865
+  },
+  {
+    "project_name": "commons-codec",
+    "project_id": "5bed58010da3ef21a58b337b",
+    "vcs_system_id": "5bed5a4635e3ea2b7ba10f97",
+    "commit_count": 1838
+  },
+  {
+    "project_name": "maven-archetype",
+    "project_id": "61435682b0e435ddc69c115a",
+    "vcs_system_id": "614356aef73e2aa3908efcb8",
+    "commit_count": 1764
+  },
+  {
+    "project_name": "commons-jcs",
+    "project_id": "5bee7a9d0da3ef21a3a094b1",
+    "vcs_system_id": "5bee7d5b35e3ea2b7ba03bfa",
+    "commit_count": 1622
+  },
+  {
+    "project_name": "directory-fortress-core",
+    "project_id": "600331161b86c4258c362292",
+    "vcs_system_id": "5caeed02504acf99a45b9c52",
+    "commit_count": 1617
+  },
+  {
+    "project_name": "maven-wagon",
+    "project_id": "61541ebab0e435ddc69c115c",
+    "vcs_system_id": "61541ed3f73e2aa390d3d8a8",
+    "commit_count": 1484
+  },
+  {
+    "project_name": "commons-bcel",
+    "project_id": "5c87a7300da3ef6c8a4bf6d8",
+    "vcs_system_id": "5c87a755504acf99a4dbf833",
+    "commit_count": 1429
+  },
+  {
+    "project_name": "commons-beanutils",
+    "project_id": "5bed276c0da3ef21a58b337a",
+    "vcs_system_id": "5bed279735e3ea2b7b9d059e",
+    "commit_count": 1341
+  },
+  {
+    "project_name": "gora",
+    "project_id": "5cae08e00da3ef745f799438",
+    "vcs_system_id": "5cae08fe504acf99a4071541",
+    "commit_count": 1329
+  },
+  {
+    "project_name": "commons-rdf",
+    "project_id": "5beebd870da3ef21a62b756e",
+    "vcs_system_id": "5bef24dc35e3ea2b7bc08208",
+    "commit_count": 1311
+  },
+  {
+    "project_name": "commons-scxml",
+    "project_id": "5beebdd90da3ef21a62b756f",
+    "vcs_system_id": "5bef24dc35e3ea2b7bc0820f",
+    "commit_count": 1216
+  },
+  {
+    "project_name": "giraph",
+    "project_id": "5bf51bf90da3ef21a2107884",
+    "vcs_system_id": "5bf51c3135e3ea2b7be8ef4d",
+    "commit_count": 1121
+  },
+  {
+    "project_name": "eagle",
+    "project_id": "5c5012230da3ef08914b280e",
+    "vcs_system_id": "5c501274621a9a77b35f7210",
+    "commit_count": 1119
+  },
+  {
+    "project_name": "commons-imaging",
+    "project_id": "5bee7a2a0da3ef21a58b337e",
+    "vcs_system_id": "5bee7d5b35e3ea2b7ba0248c",
+    "commit_count": 1066
+  }
+]
